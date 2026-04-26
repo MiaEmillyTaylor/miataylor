@@ -8,7 +8,7 @@
 body {
     font-family: 'Courier New', monospace;
     line-height: 1.6;
-    color: #d4af37;
+    color: #b8860b;
     background: linear-gradient(135deg, #1a1a1a 0%, #2d1810 100%);
     overflow-x: hidden;
     position: relative;
@@ -60,11 +60,11 @@ header {
 }
 
 .logo {
-    color: #ffbf00;
+    color: #daa520;
     font-size: 1.8rem;
     font-weight: bold;
     font-family: 'Courier New', monospace;
-    text-shadow: 0 0 10px #ff8c00;
+    text-shadow: 0 0 5px rgba(218, 165, 32, 0.5);
 }
 
 .nav-links {
@@ -77,7 +77,7 @@ header {
 }
 
 .nav-links a {
-    color: #d4af37;
+    color: #b8860b;
     text-decoration: none;
     transition: all 0.3s ease;
     position: relative;
@@ -90,7 +90,7 @@ header {
     height: 2px;
     bottom: -5px;
     left: 0;
-    background-color: #ff8c00;
+    background-color: #6b8e23;
     transition: width 0.3s ease;
 }
 
@@ -99,8 +99,8 @@ header {
 }
 
 .nav-links a:hover {
-    color: #ffbf00;
-    text-shadow: 0 0 5px #ff8c00;
+    color: #daa520;
+    text-shadow: 0 0 3px rgba(218, 165, 32, 0.3);
 }
 
 .hamburger {
@@ -112,7 +112,7 @@ header {
 .hamburger span {
     width: 25px;
     height: 3px;
-    background-color: #d4af37;
+    background-color: #b8860b;
     margin: 3px 0;
     transition: 0.3s;
 }
@@ -149,33 +149,33 @@ header {
 .hero h1 {
     font-size: 4rem;
     margin-bottom: 20px;
-    color: #ffbf00;
+    color: #daa520;
     font-family: 'Courier New', monospace;
-    text-shadow: 0 0 20px #ff8c00;
+    text-shadow: 0 0 5px rgba(218, 165, 32, 0.5);
     letter-spacing: 2px;
 }
 
 .highlight {
-    color: #ff8c00;
-    text-shadow: 0 0 15px #ff8c00;
+    color: #6b8e23;
+    text-shadow: 0 0 3px rgba(107, 142, 35, 0.3);
 }
 
 .tagline {
     font-size: 1.5rem;
     margin-bottom: 20px;
-    color: #d4af37;
+    color: #b8860b;
     font-style: italic;
 }
 
 .intro {
     font-size: 1.2rem;
     margin-bottom: 30px;
-    color: #b8860b;
+    color: #a0522d;
 }
 
 .cta-button {
     display: inline-block;
-    background: linear-gradient(45deg, #ff8c00, #ffbf00);
+    background: linear-gradient(45deg, #daa520, #6b8e23);
     color: #1a1a1a;
     padding: 15px 35px;
     text-decoration: none;
@@ -183,14 +183,14 @@ header {
     font-weight: bold;
     font-size: 1.1rem;
     transition: all 0.3s ease;
-    box-shadow: 0 0 20px rgba(255, 140, 0, 0.3);
-    border: 2px solid #ffbf00;
+    box-shadow: 0 0 10px rgba(218, 165, 32, 0.2);
+    border: 2px solid #daa520;
 }
 
 .cta-button:hover {
-    background: linear-gradient(45deg, #ffbf00, #ff8c00);
+    background: linear-gradient(45deg, #6b8e23, #daa520);
     transform: translateY(-3px);
-    box-shadow: 0 5px 25px rgba(255, 140, 0, 0.5);
+    box-shadow: 0 5px 15px rgba(218, 165, 32, 0.3);
 }
 
 .hero-image {
@@ -205,8 +205,8 @@ header {
     height: 300px;
     border-radius: 20px;
     object-fit: cover;
-    border: 3px solid #ff8c00;
-    box-shadow: 0 0 30px rgba(255, 140, 0, 0.3);
+    border: 3px solid #daa520;
+    box-shadow: 0 0 20px rgba(218, 165, 32, 0.2);
     filter: sepia(20%) hue-rotate(15deg);
 }
 
@@ -220,9 +220,9 @@ section h2 {
     font-size: 2.5rem;
     text-align: center;
     margin-bottom: 50px;
-    color: #ffbf00;
+    color: #daa520;
     font-family: 'Courier New', monospace;
-    text-shadow: 0 0 10px #ff8c00;
+    text-shadow: 0 0 5px rgba(218, 165, 32, 0.3);
     letter-spacing: 3px;
 }
 
@@ -234,7 +234,7 @@ section h2 {
     background: rgba(26, 26, 26, 0.5);
     padding: 40px;
     border-radius: 20px;
-    border: 1px solid #ff8c00;
+    border: 1px solid #daa520;
     backdrop-filter: blur(5px);
 }
 
@@ -245,7 +245,7 @@ section h2 {
 .about-text p {
     margin-bottom: 20px;
     font-size: 1.1rem;
-    color: #d4af37;
+    color: #b8860b;
     line-height: 1.8;
 }
 
@@ -257,20 +257,20 @@ section h2 {
 
 .stat {
     text-align: center;
-    background: rgba(255, 140, 0, 0.1);
+    background: rgba(218, 165, 32, 0.1);
     padding: 20px;
     border-radius: 10px;
-    border: 1px solid #ff8c00;
+    border: 1px solid #daa520;
 }
 
 .stat h3 {
-    color: #ffbf00;
+    color: #6b8e23;
     font-size: 2rem;
-    text-shadow: 0 0 10px #ff8c00;
+    text-shadow: 0 0 5px rgba(107, 142, 35, 0.3);
 }
 
 .stat p {
-    color: #b8860b;
+    color: #a0522d;
 }
 
 .about-image {
@@ -278,7 +278,7 @@ section h2 {
     height: 300px;
     background: linear-gradient(45deg, #2d1810, #1a1a1a);
     border-radius: 20px;
-    border: 2px solid #ff8c00;
+    border: 2px solid #daa520;
     position: relative;
     overflow: hidden;
 }
@@ -305,7 +305,7 @@ section h2 {
     border-radius: 15px;
     overflow: hidden;
     transition: all 0.3s ease;
-    border: 2px solid #ff8c00;
+    border: 2px solid #daa520;
     backdrop-filter: blur(10px);
     position: relative;
 }
@@ -317,7 +317,7 @@ section h2 {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, rgba(255, 140, 0, 0.1), rgba(212, 175, 55, 0.1));
+    background: linear-gradient(45deg, rgba(218, 165, 32, 0.05), rgba(107, 142, 35, 0.05));
     opacity: 0;
     transition: opacity 0.3s ease;
 }
@@ -328,8 +328,8 @@ section h2 {
 
 .project-card:hover {
     transform: translateY(-10px) rotate(1deg);
-    box-shadow: 0 15px 40px rgba(255, 140, 0, 0.3);
-    border-color: #ffbf00;
+    box-shadow: 0 15px 30px rgba(218, 165, 32, 0.2);
+    border-color: #6b8e23;
 }
 
 .project-image {
@@ -357,14 +357,14 @@ section h2 {
 }
 
 .project-info h3 {
-    color: #ffbf00;
+    color: #daa520;
     margin-bottom: 10px;
-    text-shadow: 0 0 5px #ff8c00;
+    text-shadow: 0 0 3px rgba(218, 165, 32, 0.3);
 }
 
 .project-info p {
     margin-bottom: 15px;
-    color: #d4af37;
+    color: #b8860b;
 }
 
 .project-links {
@@ -373,20 +373,20 @@ section h2 {
 }
 
 .project-link {
-    color: #d4af37;
+    color: #b8860b;
     text-decoration: none;
     padding: 8px 15px;
-    border: 1px solid #ff8c00;
+    border: 1px solid #daa520;
     border-radius: 20px;
     transition: all 0.3s ease;
-    background: rgba(255, 140, 0, 0.1);
+    background: rgba(218, 165, 32, 0.05);
 }
 
 .project-link:hover {
-    background: #ff8c00;
+    background: #daa520;
     color: #1a1a1a;
     transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(255, 140, 0, 0.4);
+    box-shadow: 0 5px 10px rgba(218, 165, 32, 0.3);
 }
 
 /* Skills Section */
@@ -400,7 +400,7 @@ section h2 {
     background: rgba(26, 26, 26, 0.8);
     padding: 30px;
     border-radius: 15px;
-    border: 2px solid #ff8c00;
+    border: 2px solid #daa520;
     backdrop-filter: blur(10px);
     position: relative;
     overflow: hidden;
@@ -413,15 +413,15 @@ section h2 {
     left: 0;
     right: 0;
     bottom: 0;
-    background: linear-gradient(45deg, rgba(255, 140, 0, 0.05), rgba(212, 175, 55, 0.05));
+    background: linear-gradient(45deg, rgba(218, 165, 32, 0.03), rgba(107, 142, 35, 0.03));
     pointer-events: none;
 }
 
 .skill-category h3 {
-    color: #ffbf00;
+    color: #daa520;
     margin-bottom: 20px;
     text-align: center;
-    text-shadow: 0 0 5px #ff8c00;
+    text-shadow: 0 0 3px rgba(218, 165, 32, 0.3);
     position: relative;
     z-index: 1;
 }
@@ -434,13 +434,13 @@ section h2 {
 
 .skill-category li {
     padding: 10px 0;
-    border-bottom: 1px solid #ff8c00;
-    color: #d4af37;
+    border-bottom: 1px solid #daa520;
+    color: #b8860b;
     transition: all 0.3s ease;
 }
 
 .skill-category li:hover {
-    color: #ffbf00;
+    color: #6b8e23;
     transform: translateX(10px);
 }
 
@@ -460,24 +460,24 @@ section h2 {
     background: rgba(26, 26, 26, 0.8);
     padding: 30px;
     border-radius: 15px;
-    border: 2px solid #ff8c00;
+    border: 2px solid #daa520;
     backdrop-filter: blur(10px);
 }
 
 .contact-info p {
     margin-bottom: 20px;
     font-size: 1.1rem;
-    color: #d4af37;
+    color: #b8860b;
     line-height: 1.8;
 }
 
 .contact-details p {
     margin-bottom: 10px;
-    color: #b8860b;
+    color: #a0522d;
 }
 
 .contact-details strong {
-    color: #ffbf00;
+    color: #daa520;
 }
 
 .social-links {
@@ -487,20 +487,20 @@ section h2 {
 }
 
 .social-link {
-    color: #d4af37;
+    color: #b8860b;
     text-decoration: none;
     padding: 10px 20px;
-    border: 1px solid #ff8c00;
+    border: 1px solid #daa520;
     border-radius: 25px;
     transition: all 0.3s ease;
-    background: rgba(255, 140, 0, 0.1);
+    background: rgba(218, 165, 32, 0.05);
 }
 
 .social-link:hover {
-    background: #ff8c00;
+    background: #daa520;
     color: #1a1a1a;
     transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(255, 140, 0, 0.4);
+    box-shadow: 0 5px 10px rgba(218, 165, 32, 0.3);
 }
 
 .contact-form {
@@ -508,7 +508,7 @@ section h2 {
     background: rgba(26, 26, 26, 0.8);
     padding: 30px;
     border-radius: 15px;
-    border: 2px solid #ff8c00;
+    border: 2px solid #daa520;
     backdrop-filter: blur(10px);
 }
 
@@ -519,7 +519,7 @@ section h2 {
 .form-group label {
     display: block;
     margin-bottom: 5px;
-    color: #ffbf00;
+    color: #daa520;
     font-weight: bold;
 }
 
@@ -528,9 +528,9 @@ section h2 {
     width: 100%;
     padding: 12px;
     background: rgba(45, 24, 16, 0.5);
-    border: 1px solid #ff8c00;
+    border: 1px solid #daa520;
     border-radius: 8px;
-    color: #d4af37;
+    color: #b8860b;
     font-family: inherit;
     transition: all 0.3s ease;
 }
@@ -538,13 +538,13 @@ section h2 {
 .form-group input:focus,
 .form-group textarea:focus {
     outline: none;
-    border-color: #ffbf00;
-    box-shadow: 0 0 10px rgba(255, 140, 0, 0.3);
+    border-color: #6b8e23;
+    box-shadow: 0 0 5px rgba(218, 165, 32, 0.2);
     background: rgba(45, 24, 16, 0.8);
 }
 
 .submit-button {
-    background: linear-gradient(45deg, #ff8c00, #ffbf00);
+    background: linear-gradient(45deg, #daa520, #6b8e23);
     color: #1a1a1a;
     border: none;
     padding: 15px 35px;
@@ -553,13 +553,13 @@ section h2 {
     font-size: 1.1rem;
     font-weight: bold;
     transition: all 0.3s ease;
-    box-shadow: 0 0 20px rgba(255, 140, 0, 0.3);
+    box-shadow: 0 0 10px rgba(218, 165, 32, 0.2);
 }
 
 .submit-button:hover {
-    background: linear-gradient(45deg, #ffbf00, #ff8c00);
+    background: linear-gradient(45deg, #6b8e23, #daa520);
     transform: translateY(-3px);
-    box-shadow: 0 5px 25px rgba(255, 140, 0, 0.5);
+    box-shadow: 0 5px 15px rgba(218, 165, 32, 0.3);
 }
 
 /* Footer */
@@ -567,12 +567,12 @@ footer {
     background: rgba(26, 26, 26, 0.9);
     padding: 20px 0;
     text-align: center;
-    border-top: 2px solid #ff8c00;
+    border-top: 2px solid #daa520;
     backdrop-filter: blur(10px);
 }
 
 footer p {
-    color: #d4af37;
+    color: #b8860b;
     font-size: 0.9rem;
 }
 
@@ -650,8 +650,4 @@ footer p {
 
 section {
     animation: fadeInUp 0.6s ease-out;
-}
-
-.hero h1 {
-    animation: glow 3s ease-in-out infinite;
 }

@@ -29,45 +29,13 @@ navLinks.addEventListener('click', (e) => {
     }
 });
 
-// Form validation and submission
-const contactForm = document.getElementById('contactForm');
-
-contactForm.addEventListener('submit', function(e) {
-    e.preventDefault();
-
-    const name = document.getElementById('name').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const message = document.getElementById('message').value.trim();
-
-    // Simple validation
-    if (!name || !email || !message) {
-        alert('Please fill in all fields.');
-        return;
-    }
-
-    if (!isValidEmail(email)) {
-        alert('Please enter a valid email address.');
-        return;
-    }
-
-    // Here you would typically send the form data to a server
-    // For now, we'll just show a success message
-    alert('Thank you for your message! I\'ll get back to you soon.');
-    contactForm.reset();
-});
-
-function isValidEmail(email) {
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    return emailRegex.test(email);
-}
-
 // Add scroll effect to navigation
 window.addEventListener('scroll', () => {
     const header = document.querySelector('header');
     if (window.scrollY > 100) {
-        header.style.backgroundColor = 'rgba(15, 20, 15, 0.95)';
+        header.style.backgroundColor = 'rgba(26, 26, 26, 0.95)';
     } else {
-        header.style.backgroundColor = '#0f140f';
+        header.style.backgroundColor = '#1a1a1a';
     }
 });
 
