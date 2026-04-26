@@ -3,151 +3,245 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mia Taylor — Code Portfolio</title>
+    <title>Mia Taylor — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Hanken+Grotesk:wght@300;400;500;700;900&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- Fixed coordinate readout -->
+    <div class="coord-display" id="coordDisplay">x:000 y:000</div>
+
     <header>
-        <div class="nav-container">
-            <div class="brand">
-                <span class="logo">Mia Taylor</span>
-                <span class="tagline">code portfolio</span>
+        <div class="nav-inner">
+            <div class="nav-left">
+                <span class="nav-index">01</span>
+                <a href="#home" class="wordmark">MT</a>
+                <span class="nav-slash">/</span>
+                <span class="nav-sub">mia taylor</span>
             </div>
-            <div class="nav-status">branch: <span class="branch-name">main</span></div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-            </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+            <nav class="nav-links">
+                <a href="#about" data-num="02">about</a>
+                <a href="#projects" data-num="03">projects</a>
+                <a href="#skills" data-num="04">skills</a>
+            </nav>
+            <button class="hamburger" aria-label="Menu">
+                <span></span><span></span>
+            </button>
+        </div>
+        <div class="nav-mobile" id="mobileNav">
+            <a href="#about" data-num="02">about</a>
+            <a href="#projects" data-num="03">projects</a>
+            <a href="#skills" data-num="04">skills</a>
         </div>
     </header>
 
     <main>
+
+        <!-- HERO -->
         <section id="home" class="hero">
-            <div class="hero-copy">
-                <p class="eyebrow">workspace / personal build</p>
-                <h1>Hi, I'm <span class="highlight">Mia Taylor</span></h1>
-                <p class="hero-text">I specialize in planning, business strategy, backend development, robotics, and IT infrastructure. This portfolio showcases my diverse technical and strategic skills.</p>
-                <div class="hero-actions">
-                    <a href="#projects" class="button">Inspect projects</a>
-                    <a href="#skills" class="button button-secondary">View skills</a>
+            <div class="hero-grid">
+                <div class="hero-left">
+                    <div class="hero-tag">[ workspace / personal build ]</div>
+                    <h1 class="hero-name">
+                        <span class="name-mia">Mia</span>
+                        <span class="name-taylor">Taylor</span>
+                    </h1>
+                    <p class="hero-role">frontend engineer<br><em>& interface thinker</em></p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn-primary">inspect projects</a>
+                        <a href="#skills" class="btn-ghost">view skills ↓</a>
+                    </div>
+                </div>
+
+                <div class="hero-right">
+                    <div class="terminal-wrap">
+                        <div class="terminal-bar">
+                            <span class="term-btn"></span>
+                            <span class="term-btn"></span>
+                            <span class="term-btn"></span>
+                            <span class="term-label">~ mia-taylor.js</span>
+                        </div>
+                        <pre class="term-body" id="typedCode"></pre>
+                    </div>
+
+                    <div class="stat-row">
+                        <div class="stat-box">
+                            <span class="stat-num">3+</span>
+                            <span class="stat-label">years coding</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-num">12</span>
+                            <span class="stat-label">projects shipped</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-num">∞</span>
+                            <span class="stat-label">coffee consumed</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <div class="hero-terminal">
-                <div class="terminal-header">
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                    <span class="dot"></span>
-                    <span class="terminal-title">mia-taylor.js</span>
+
+            <!-- Circuit trace decoration -->
+            <svg class="circuit-deco" viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 60 H40 L60 40 H100 L120 60 H160 L180 40 H200" stroke="currentColor" stroke-width="0.5" opacity="0.3"/>
+                <circle cx="40" cy="60" r="3" stroke="currentColor" stroke-width="0.5" opacity="0.4"/>
+                <circle cx="160" cy="60" r="3" stroke="currentColor" stroke-width="0.5" opacity="0.4"/>
+                <path d="M100 60 V80 H130" stroke="currentColor" stroke-width="0.5" opacity="0.2"/>
+                <rect x="60" y="35" width="6" height="10" stroke="currentColor" stroke-width="0.5" opacity="0.3"/>
+                <rect x="130" y="75" width="10" height="6" stroke="currentColor" stroke-width="0.5" opacity="0.3"/>
+            </svg>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about-section">
+            <div class="section-header">
+                <span class="sec-num">02</span>
+                <h2>about</h2>
+                <div class="sec-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-lead">Builder. I like terminal-feel UIs, precise spacing, and motion that has a reason to exist.</p>
+                    <p>This portfolio is a repository I actually want to keep opening — not a corporate brochure. Everything here is deliberate: the grid, the type scale, the details that you might miss on a first pass.</p>
+                    <p>I'm drawn to the intersection of engineering precision and visual craft. Tools should be beautiful. Interfaces should feel inevitable.</p>
                 </div>
-                <pre class="terminal-code" id="typedCode"></pre>
+                <div class="about-meta">
+                    <div class="meta-card">
+                        <div class="meta-file">profile.js</div>
+                        <pre class="meta-code"><code><span class="k">const</span> me = {
+  name: <span class="s">"Mia Taylor"</span>,
+  role: <span class="s">"Frontend engineer"</span>,
+  focus: [
+    <span class="s">"UI systems"</span>,
+    <span class="s">"dev tooling"</span>,
+    <span class="s">"micro-interactions"</span>
+  ],
+  available: <span class="k">true</span>
+};</code></pre>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section id="about" class="about">
-            <div class="section-grid">
-                <div class="content-box">
-                    <h2>about</h2>
-                    <p>I'm a versatile developer and engineer with expertise in planning, business strategy, backend systems, robotics, and IT infrastructure. My work spans from strategic planning to hands-on technical implementation.</p>
-                    <p>Rather than a corporate brochure, this portfolio reflects my diverse skill set in a clean, codebase-inspired environment.</p>
-                </div>
-                <div class="code-card">
-                    <div class="code-title">profile.js</div>
-                    <pre><code><span class="keyword">const</span> me = {<br>  <span class="prop">name</span>: <span class="string">"Mia Taylor"</span>,<br>  <span class="prop">role</span>: <span class="string">"Developer & Engineer"</span>,<br>  <span class="prop">focus</span>: <span class="string">"Planning, Business, Backend, Robotics, IT"</span>,<br>  <span class="prop">style</span>: <span class="string">"dark, green, codebase"</span><br>};</code></pre>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="projects">
-            <div class="section-inner">
+        <!-- PROJECTS -->
+        <section id="projects" class="projects-section">
+            <div class="section-header">
+                <span class="sec-num">03</span>
                 <h2>projects</h2>
-                <div class="project-grid">
-                    <article class="project-card">
-                        <div class="project-meta"><span class="project-tag">open-source</span><span class="project-lang">JavaScript</span></div>
+                <div class="sec-line"></div>
+            </div>
+
+            <div class="projects-list">
+
+                <article class="project-row">
+                    <div class="project-index">001</div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">open-source</span>
+                            <span class="tag lang">JavaScript</span>
+                        </div>
                         <h3>config-manager</h3>
-                        <p>A CLI-style dashboard for managing app settings and environment variables in a clear, coded UI.</p>
-                        <div class="project-links">
-                            <a href="#" class="project-link">repo</a>
-                            <a href="#" class="project-link">demo</a>
+                        <p>CLI-style dashboard for managing app settings and environment variables. Built around a clear, coded UI that feels like a real dev tool.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="proj-link">repo ↗</a>
+                        <a href="#" class="proj-link">demo ↗</a>
+                    </div>
+                </article>
+
+                <article class="project-row">
+                    <div class="project-index">002</div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">web app</span>
+                            <span class="tag lang">React</span>
                         </div>
-                    </article>
-                    <article class="project-card">
-                        <div class="project-meta"><span class="project-tag">web app</span><span class="project-lang">React</span></div>
                         <h3>studio-dashboard</h3>
-                        <p>A polished tool designed to feel like a developer workspace with dark surfaces, glowing UI, and responsive motion.</p>
-                        <div class="project-links">
-                            <a href="#" class="project-link">repo</a>
-                            <a href="#" class="project-link">demo</a>
+                        <p>A polished workspace tool — dark surfaces, glowing UI, and responsive motion. Designed to feel like an environment you <em>want</em> to live in.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="proj-link">repo ↗</a>
+                        <a href="#" class="proj-link">demo ↗</a>
+                    </div>
+                </article>
+
+                <article class="project-row">
+                    <div class="project-index">003</div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">build tool</span>
+                            <span class="tag lang">Node.js</span>
                         </div>
-                    </article>
-                    <article class="project-card">
-                        <div class="project-meta"><span class="project-tag">build tool</span><span class="project-lang">Node.js</span></div>
                         <h3>deploy-watch</h3>
-                        <p>An automation utility for deployments, build feedback, and quick iteration in a lightweight terminal-first interface.</p>
-                        <div class="project-links">
-                            <a href="#" class="project-link">repo</a>
-                            <a href="#" class="project-link">demo</a>
-                        </div>
-                    </article>
+                        <p>Automation utility for deployments and build feedback. Lightweight, terminal-first, fast. Built for iteration speed.</p>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="proj-link">repo ↗</a>
+                        <a href="#" class="proj-link">demo ↗</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="skills-section">
+            <div class="section-header">
+                <span class="sec-num">04</span>
+                <h2>skills</h2>
+                <div class="sec-line"></div>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-col">
+                    <div class="skill-label">languages</div>
+                    <ul>
+                        <li>JavaScript</li>
+                        <li>TypeScript</li>
+                        <li>HTML &amp; CSS</li>
+                        <li>Python</li>
+                    </ul>
+                </div>
+                <div class="skill-col">
+                    <div class="skill-label">frameworks</div>
+                    <ul>
+                        <li>React</li>
+                        <li>Next.js</li>
+                        <li>Node.js</li>
+                        <li>Express</li>
+                    </ul>
+                </div>
+                <div class="skill-col">
+                    <div class="skill-label">tools</div>
+                    <ul>
+                        <li>Git &amp; CLI</li>
+                        <li>VS Code</li>
+                        <li>Docker</li>
+                        <li>Figma</li>
+                    </ul>
+                </div>
+                <div class="skill-col skill-highlight">
+                    <div class="skill-label">currently learning</div>
+                    <ul>
+                        <li>Rust</li>
+                        <li>WebAssembly</li>
+                        <li>Systems design</li>
+                        <li>Cybersecurity</li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <section id="skills" class="skills">
-            <div class="section-inner">
-                <h2>skills</h2>
-                <div class="skill-grid">
-                    <div class="skill-box">
-                        <h3>planning & business</h3>
-                        <ul>
-                            <li>Project Planning</li>
-                            <li>Business Analysis</li>
-                            <li>Requirements Gathering</li>
-                            <li>Agile/Scrum</li>
-                        </ul>
-                    </div>
-                    <div class="skill-box">
-                        <h3>backend development</h3>
-                        <ul>
-                            <li>Node.js</li>
-                            <li>Express</li>
-                            <li>APIs</li>
-                            <li>Databases</li>
-                        </ul>
-                    </div>
-                    <div class="skill-box">
-                        <h3>robotics & arduino</h3>
-                        <ul>
-                            <li>Arduino Programming</li>
-                            <li>Embedded Systems</li>
-                            <li>Sensors & Actuators</li>
-                            <li>Prototyping</li>
-                        </ul>
-                    </div>
-                    <div class="skill-box">
-                        <h3>it & infrastructure</h3>
-                        <ul>
-                            <li>Networking</li>
-                            <li>System Administration</li>
-                            <li>Cloud Services</li>
-                            <li>Security</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
     </main>
 
     <footer>
         <div class="footer-inner">
-            <span>built in code</span>
-            <span>© 2024 Mia Taylor</span>
+            <span class="footer-copy">© 2025 Mia Taylor</span>
+            <span class="footer-center">built by hand, not template</span>
+            <span class="footer-branch">branch: <code>main</code></span>
         </div>
     </footer>
 
