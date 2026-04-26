@@ -3,151 +3,140 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Portfolio</title>
+    <title>Mia Taylor — Code Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <nav>
-            <div class="nav-container">
-                <h1 class="logo">Mia Taylor</h1>
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                </ul>
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
+        <div class="nav-container">
+            <div class="brand">
+                <span class="logo">Mia Taylor</span>
+                <span class="tagline">code portfolio</span>
             </div>
-        </nav>
+            <div class="nav-status">branch: <span class="branch-name">main</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
     </header>
 
     <main>
         <section id="home" class="hero">
-            <div class="hero-content">
-                <h1>Hello, I'm <span class="highlight">Mia Taylor</span></h1>
-                <p class="tagline">Creative Developer | Indie Maker | Code Enthusiast</p>
-                <p class="intro">Welcome to my portfolio. Here you'll find my projects, skills, and ways to get in touch.</p>
-                <a href="#projects" class="cta-button">View My Work</a>
+            <div class="hero-copy">
+                <p class="eyebrow">workspace / personal build</p>
+                <h1>Hi, I'm <span class="highlight">Mia Taylor</span></h1>
+                <p class="hero-text">I specialize in planning, business strategy, backend development, robotics, and IT infrastructure. This portfolio showcases my diverse technical and strategic skills.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="button">Inspect projects</a>
+                    <a href="#skills" class="button button-secondary">View skills</a>
+                </div>
             </div>
-            <div class="hero-image">
-                <!-- Add your photo here -->
-                <img src="profile.jpg" alt="Your Photo" class="profile-pic">
+            <div class="hero-terminal">
+                <div class="terminal-header">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="terminal-title">mia-taylor.js</span>
+                </div>
+                <pre class="terminal-code" id="typedCode"></pre>
             </div>
         </section>
 
         <section id="about" class="about">
-            <div class="container">
-                <h2>About Me</h2>
-                <div class="about-content">
-                    <div class="about-text">
-                        <p>I'm a passionate developer with experience in web development, design, and problem-solving. I love creating beautiful, functional applications that make a difference.</p>
-                        <p>When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or enjoying outdoor activities.</p>
-                        <div class="stats">
-                            <div class="stat">
-                                <h3>5+</h3>
-                                <p>Years Experience</p>
-                            </div>
-                            <div class="stat">
-                                <h3>50+</h3>
-                                <p>Projects Completed</p>
-                            </div>
-                            <div class="stat">
-                                <h3>20+</h3>
-                                <p>Happy Clients</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="about-image">
-                        <!-- Another image or illustration -->
-                    </div>
+            <div class="section-grid">
+                <div class="content-box">
+                    <h2>about</h2>
+                    <p>I'm a versatile developer and engineer with expertise in planning, business strategy, backend systems, robotics, and IT infrastructure. My work spans from strategic planning to hands-on technical implementation.</p>
+                    <p>Rather than a corporate brochure, this portfolio reflects my diverse skill set in a clean, codebase-inspired environment.</p>
+                </div>
+                <div class="code-card">
+                    <div class="code-title">profile.js</div>
+                    <pre><code><span class="keyword">const</span> me = {<br>  <span class="prop">name</span>: <span class="string">"Mia Taylor"</span>,<br>  <span class="prop">role</span>: <span class="string">"Developer & Engineer"</span>,<br>  <span class="prop">focus</span>: <span class="string">"Planning, Business, Backend, Robotics, IT"</span>,<br>  <span class="prop">style</span>: <span class="string">"dark, green, codebase"</span><br>};</code></pre>
                 </div>
             </div>
         </section>
 
         <section id="projects" class="projects">
-            <div class="container">
-                <h2>My Projects</h2>
+            <div class="section-inner">
+                <h2>projects</h2>
                 <div class="project-grid">
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="project1.jpg" alt="Project 1">
+                    <article class="project-card">
+                        <div class="project-meta"><span class="project-tag">open-source</span><span class="project-lang">JavaScript</span></div>
+                        <h3>config-manager</h3>
+                        <p>A CLI-style dashboard for managing app settings and environment variables in a clear, coded UI.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link">repo</a>
+                            <a href="#" class="project-link">demo</a>
                         </div>
-                        <div class="project-info">
-                            <h3>Project Title 1</h3>
-                            <p>Description of the project. Technologies used: HTML, CSS, JS.</p>
-                            <div class="project-links">
-                                <a href="#" class="project-link">Live Demo</a>
-                                <a href="#" class="project-link">GitHub</a>
-                            </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-meta"><span class="project-tag">web app</span><span class="project-lang">React</span></div>
+                        <h3>studio-dashboard</h3>
+                        <p>A polished tool designed to feel like a developer workspace with dark surfaces, glowing UI, and responsive motion.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link">repo</a>
+                            <a href="#" class="project-link">demo</a>
                         </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="project2.jpg" alt="Project 2">
+                    </article>
+                    <article class="project-card">
+                        <div class="project-meta"><span class="project-tag">build tool</span><span class="project-lang">Node.js</span></div>
+                        <h3>deploy-watch</h3>
+                        <p>An automation utility for deployments, build feedback, and quick iteration in a lightweight terminal-first interface.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link">repo</a>
+                            <a href="#" class="project-link">demo</a>
                         </div>
-                        <div class="project-info">
-                            <h3>Project Title 2</h3>
-                            <p>Description of the project. Technologies used: React, Node.js.</p>
-                            <div class="project-links">
-                                <a href="#" class="project-link">Live Demo</a>
-                                <a href="#" class="project-link">GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <div class="project-image">
-                            <img src="project3.jpg" alt="Project 3">
-                        </div>
-                        <div class="project-info">
-                            <h3>Project Title 3</h3>
-                            <p>Description of the project. Technologies used: Python, Django.</p>
-                            <div class="project-links">
-                                <a href="#" class="project-link">Live Demo</a>
-                                <a href="#" class="project-link">GitHub</a>
-                            </div>
-                        </div>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
 
         <section id="skills" class="skills">
-            <div class="container">
-                <h2>Skills & Technologies</h2>
-                <div class="skills-grid">
-                    <div class="skill-category">
-                        <h3>Frontend</h3>
+            <div class="section-inner">
+                <h2>skills</h2>
+                <div class="skill-grid">
+                    <div class="skill-box">
+                        <h3>planning & business</h3>
                         <ul>
-                            <li>HTML5</li>
-                            <li>CSS3</li>
-                            <li>JavaScript</li>
-                            <li>React</li>
-                            <li>Vue.js</li>
+                            <li>Project Planning</li>
+                            <li>Business Analysis</li>
+                            <li>Requirements Gathering</li>
+                            <li>Agile/Scrum</li>
                         </ul>
                     </div>
-                    <div class="skill-category">
-                        <h3>Backend</h3>
+                    <div class="skill-box">
+                        <h3>backend development</h3>
                         <ul>
                             <li>Node.js</li>
-                            <li>Python</li>
-                            <li>Django</li>
-                            <li>Express.js</li>
-                            <li>MongoDB</li>
+                            <li>Express</li>
+                            <li>APIs</li>
+                            <li>Databases</li>
                         </ul>
                     </div>
-                    <div class="skill-category">
-                        <h3>Tools</h3>
+                    <div class="skill-box">
+                        <h3>robotics & arduino</h3>
                         <ul>
-                            <li>Git</li>
-                            <li>Docker</li>
-                            <li>VS Code</li>
-                            <li>Figma</li>
-                            <li>Postman</li>
+                            <li>Arduino Programming</li>
+                            <li>Embedded Systems</li>
+                            <li>Sensors & Actuators</li>
+                            <li>Prototyping</li>
+                        </ul>
+                    </div>
+                    <div class="skill-box">
+                        <h3>it & infrastructure</h3>
+                        <ul>
+                            <li>Networking</li>
+                            <li>System Administration</li>
+                            <li>Cloud Services</li>
+                            <li>Security</li>
                         </ul>
                     </div>
                 </div>
@@ -156,8 +145,9 @@
     </main>
 
     <footer>
-        <div class="container">
-            <p>&copy; 2024 Mia Taylor. All rights reserved.</p>
+        <div class="footer-inner">
+            <span>built in code</span>
+            <span>© 2024 Mia Taylor</span>
         </div>
     </footer>
 
